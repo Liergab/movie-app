@@ -14,6 +14,4 @@ export default defineConfig({
       },
     },
   },
-})
-
-// set to render when deployment
+});

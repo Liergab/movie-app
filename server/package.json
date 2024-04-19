@@ -5,7 +5,7 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "dev": "nodemon ./index.js",
+    "dev": "node init && nodemon ./index.js",
     "client": "npm run dev --prefix ../client",
     "fullstack": "concurrently \"npm run dev\" \"npm run client\" "
   },
